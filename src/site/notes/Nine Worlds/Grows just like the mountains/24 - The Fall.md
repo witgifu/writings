@@ -47,9 +47,9 @@ There was a warm body in his arms. A shaven head, delicate limbs. Kip held on fi
 
 There was no light.
 
-The wind howled around them, biting. Not the pleasant snowfall of Astandalas, but driving like a summer storm of ice. Hail, but tiny and sharp and piercing into them. The wind pushed them, back down, the path, back the way they had come.
+The wind howled around them, biting. Not the pleasant snowfall of Astandalas, but driving like a summer storm of ice. Hail, but tiny and sharp and piercing into them. The wind pushed them, back down the path, back the way they had come.
 
-A howl, behind them. Was it a wolf, or something bigger? They must not stop, must keep moving, get away from whatever it was. Another howl, and a third. They were being hunted from behind and frozen from in front. The path in the dense dark forest had only forward and back. They hurried forward, stumbling, shivering, clutching each other.
+A howl, behind them. Was it a wolf, or something bigger? They must not stop, must keep moving, get away from whatever it was. A second howl, and a third. They were being hunted from behind and frozen from in front. The path in the dense dark forest had only forward and back. They hurried forward, stumbling, shivering, clutching each other.
 
 ---
 
@@ -87,12 +87,12 @@ Kip opened his eyes, and there was, not light, but different shades of darkness.
 
 “Something has changed,” said Kip, squinting, trying to see if the shades of darkness might resolve into something. Conju whimpered, quietly.
 
-Then Kip spotted a tiny pinprick of light. “There's a light,” he said, and pulling Conju after him, scrambled out of the bed. The bed that they had been in, before all of… whatever it was… happened. Over to where the window that looked out on Astandalas was, the curtains shut against the lights of the city.
+Then Kip spotted a tiny pinprick of light. “There's a light,” he said, and pulling Conju after him, scrambled out of the bed. The bed that they had been in, before all of… whatever it was… happened. Over to where the window that looked out on Astandalas, the curtains shut against the lights of the city.
 
 He pulled back the curtains, and looked out. The world was dark, and if Astandalas was there, every light and every fire was gone. But what he had seen through the crack in the curtains was the stars. The wake of the ancestors' ships, spread across the sky. The bright guides—
 
 No. Those were the stars of Zunidh, his home world. The stars of Ysthar were different, although they also had a river of stars. They should be different. He didn't know those constellations, the star-paths or the zenith stars or anything else. 
 
-He knew these constellations. They echoed in his mind, in his bones, with Buru Tovo's voice.
+But. He *did* know these constellations. They echoed in his mind, in his bones, with Buru Tovo's voice.
 
 “We're on Zunidh,” he said, not understanding how that was possible, and yet certain it was true.
