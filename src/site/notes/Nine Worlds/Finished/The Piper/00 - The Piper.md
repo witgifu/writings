@@ -11,7 +11,7 @@ The Navy is to collect a special tithe. For the ascension of the new Emperor, Sh
 
 [[Nine Worlds/Finished/The Piper/01 - Announcement\|01 - Announcement]]
 [[Nine Worlds/Finished/The Piper/02 - Volunteers\|02 - Volunteers]]
-[[Nine Worlds/Finished/The Piper/03 - Selection\|03 - Selection]]
+[[Nine Worlds/Finished/The Piper/03 - Selection\|Nine Worlds/Finished/The Piper/03 - Selection]]
 [[Nine Worlds/Finished/The Piper/04 - Lady Mairel\|04 - Lady Mairel]]
 [[Nine Worlds/Finished/The Piper/05 - Ritual\|05 - Ritual]]
 [[Nine Worlds/Finished/The Piper/06 - Port\|06 - Port]]
