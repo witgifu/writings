@@ -14,7 +14,7 @@
 [[Nine Worlds/To Be Elevated/Part 2 - Marwn/Day 3 - Scour\|Day 3 - Scour]]
 
 ### Part 3 - Emperor
-[[Nine Worlds/To Be Elevated/Part 3 - Emperor/Day 1 - Emperor\|Day 1 - Emperor]]
+[[Nine Worlds/To Be Elevated/Part 3 - Emperor/Day 1 - Detached\|Day 1 - Detached]]
 [[Nine Worlds/To Be Elevated/Part 3 - Emperor/Day 2 - Jailers\|Day 2 - Jailers]]
 [[Nine Worlds/To Be Elevated/Part 3 - Emperor/Day 3 - Education\|Day 3 - Education]]
 [[Nine Worlds/To Be Elevated/Part 3 - Emperor/Day 4 - Puppet\|Day 4 - Puppet]]
